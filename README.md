@@ -42,22 +42,22 @@ Black-box testing against the **RAWAN & FATEMA** portal identified and weaponize
 * **Stored Cross-Site Scripting (`feedback.php`):** Executed persistent JavaScript payloads (`<script>alert('Hacked by Rawan')</script>`).
 
 <p align="center">
-  <img src="images/03-vulnerable-ecommerce-home.jpg" alt="RAWAN & FATEMA Portal Homepage" width="850" />
+  <img src="images/03-vulnerable-ecommerce-home.png" alt="RAWAN & FATEMA Portal Homepage" width="850" />
 </p>
 <p align="center">
-  <img src="images/04-sqli-auth-bypass.jpg" alt="SQL Injection Authentication Bypass" width="850" />
+  <img src="images/04-sqli-auth-bypass.png" alt="SQL Injection Authentication Bypass" width="850" />
 </p>
 <p align="center">
   <img src="images/05-file-upload-webshell.png" alt="Arbitrary PHP File Upload Success" width="850" />
 </p>
 <p align="center">
-  <img src="images/06-rce-webshell-etc-passwd.jpg" alt="Reading /etc/passwd via RCE Web Shell" width="850" />
+  <img src="images/06-rce-webshell-etc-passwd.png" alt="Reading /etc/passwd via RCE Web Shell" width="850" />
 </p>
 <p align="center">
-  <img src="images/07-cmdi-tracking-exploit.jpg" alt="OS Command Injection on Tracking Page" width="850" />
+  <img src="images/07-cmdi-tracking-exploit.png" alt="OS Command Injection on Tracking Page" width="850" />
 </p>
 <p align="center">
-  <img src="images/08-stored-xss-exploit.jpg" alt="Stored XSS Feedback Form Alert" width="850" />
+  <img src="images/08-stored-xss-exploit.png" alt="Stored XSS Feedback Form Alert" width="850" />
 </p>
 ---
 
