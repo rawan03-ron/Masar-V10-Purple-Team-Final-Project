@@ -11,11 +11,12 @@
 
 ## 1. Executive Summary & Project Overview
 
-This comprehensive final report documents the complete **Purple Team** lifecycle executed against the custom e-commerce and digital forensics platform **"RAWAN & FATEMA"**. The engagement integrated four core operational pillars:
-1. **Infrastructure & Observability (Student 1):** Deployment of a 3-tier isolated lab with centralized log forwarding (`filestream` for Apache access logs and system audit logs).
-2. **Offensive Penetration Testing (Student 2):** Black-box assessment uncovering four application-level vulnerabilities: **SQL Injection**, **Arbitrary File Upload (RCE)**, **OS Command Injection**, and **Stored Cross-Site Scripting**.
-3. **Incident Response & Detection Engineering (Student 3):** Timeline reconstruction via Wazuh SIEM, forensic artifact hunting, web shell containment/purge, and Wazuh alert rule tuning.
-4. **Code Remediation & Version Control (Student 4):** Git-managed source code patching implementing strict input validation, output encoding, MIME allowlists, and patch verification via re-exploitation testing.
+This end-to-end **Purple Team** project demonstrates the complete lifecycle of **developing, attacking, defending, and patching** a custom PHP/Apache e-commerce web application (**"RAWAN & FATEMA"**) built from scratch inside an isolated 3-tier virtual lab:
+
+1. **Full-Stack Development & SIEM Observability (Student 1):** Built a custom vulnerable PHP web application from scratch and configured centralized real-time log forwarding (`Filebeat` ➔ `Wazuh SIEM`) for Apache access and system audit logs.
+2. **Offensive Penetration Testing (Student 2):** Conducted a black-box penetration test uncovering and exploiting four critical vulnerabilities (**SQL Injection**, **Arbitrary File Upload / RCE**, **OS Command Injection**, and **Stored XSS**).
+3. **Incident Response & Detection Engineering (Student 3):** Reconstructed the full attack timeline in **Wazuh SIEM**, performed forensic containment by purging uploaded web shells, and engineered custom DQL detection queries.
+4. **Code Remediation, Git Patching & Re-Testing (Student 4):** Refactored the vulnerable PHP source code under **Git** version control (`d715b36` ➔ `c978faa`) and verified patch effectiveness through re-exploitation testing.
 
 ---
 
